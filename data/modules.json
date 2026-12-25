@@ -1,0 +1,30 @@
+[
+  {
+    "number": 1,
+    "slug": "get-started",
+    "title": "Get started",
+    "summary": "Get GeoLibre, find your way around, make a first map, and save it as a project.",
+    "playlist": "PLTAa8JIjzWSo"
+  },
+  {
+    "number": 2,
+    "slug": "map-and-view",
+    "title": "Maps and 3D view",
+    "summary": "Change the basemap and projection, switch to the globe, show terrain, and add gridlines.",
+    "playlist": "PLGy_XyQlVJjo"
+  },
+  {
+    "number": 3,
+    "slug": "add-data",
+    "title": "Add data",
+    "summary": "Open vector files, tables, rasters, cloud formats and web services, or download OpenStreetMap data.",
+    "playlist": "PLKZNoUfHLmxQ"
+  },
+  {
+    "number": 4,
+    "slug": "layers-and-symbology",
+    "title": "Layers and symbology",
+    "summary": "Organize layers, then style them with icons, categories, heatmaps, charts, popups and 3D.",
+    "playlist": "PLCD14oKeNC8g"
+  }
+]
