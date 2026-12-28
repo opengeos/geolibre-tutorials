@@ -33,3 +33,8 @@ Get real features from web services in GeoLibre: add lakes from an OGC API Featu
 Lakes: pygeoapi demo server, <https://demo.pygeoapi.io/master/collections/lakes><br>
 Dutch provinces: PDOK WFS, <https://service.pdok.nl/cbs/gebiedsindelingen/2024/wfs/v1_0> (layer provincie\_gegeneraliseerd).<br>
 Basemap: OpenFreeMap (<https://openfreemap.org>), © OpenMapTiles, data © OpenStreetMap contributors (ODbL, <https://www.openstreetmap.org/copyright>).
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

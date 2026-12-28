@@ -32,3 +32,8 @@ Download OpenStreetMap buildings and roads for the area on screen in GeoLibre, p
 
 Buildings and roads: © OpenStreetMap contributors (ODbL, <https://www.openstreetmap.org/copyright>), downloaded for the area of Bogotá shown in the video.<br>
 Basemap: OpenFreeMap (<https://openfreemap.org>), © OpenMapTiles, data © OpenStreetMap contributors (ODbL, <https://www.openstreetmap.org/copyright>).
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

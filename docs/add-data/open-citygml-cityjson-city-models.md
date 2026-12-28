@@ -33,3 +33,8 @@ Open a 3D city model in GeoLibre through CityGML / CityJSON: check what it holds
 
 3D city model: tile 9-284-556 of 3DBAG (v20250903), © 3DBAG by tudelft3d and 3DGI, CC BY 4.0 (<https://creativecommons.org/licenses/by/4.0/>), <https://3dbag.nl><br>
 Basemap: OpenFreeMap (<https://openfreemap.org>), © OpenMapTiles, data © OpenStreetMap contributors (ODbL, <https://www.openstreetmap.org/copyright>).
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

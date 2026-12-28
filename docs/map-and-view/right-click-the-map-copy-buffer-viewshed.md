@@ -33,3 +33,8 @@ Use the map's right-click menu in GeoLibre: copy a coordinate, center the map, c
 
 Terrain elevation: Terrain Tiles on AWS, <https://s3.amazonaws.com/elevation-tiles-prod> (credits: <https://registry.opendata.aws/terrain-tiles/>).<br>
 Basemap: OpenFreeMap (<https://openfreemap.org>), © OpenMapTiles, data © OpenStreetMap contributors (ODbL, <https://www.openstreetmap.org/copyright>).
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

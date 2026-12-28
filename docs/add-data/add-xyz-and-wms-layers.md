@@ -34,3 +34,8 @@ Aerial imagery: USGS The National Map, <https://basemap.nationalmap.gov/arcgis/r
 Land cover: NLCD 2021 from the MRLC web map service, <https://www.mrlc.gov/geoserver/mrlc_display/wms> (public domain).<br>
 Bathymetry: GEBCO web map service, <https://wms.gebco.net/mapserv> (layer GEBCO\_LATEST), <https://www.gebco.net><br>
 Basemap: OpenFreeMap (<https://openfreemap.org>), © OpenMapTiles, data © OpenStreetMap contributors (ODbL, <https://www.openstreetmap.org/copyright>).
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

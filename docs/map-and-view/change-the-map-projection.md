@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/jRfAEiNwUSE/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/jRfAEiNwUSE" title="Change the map projection in GeoLibre" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 2: Maps and 3D view](index.md) · Lesson 2.7 · 0:53 · 2026-12-24 · [Watch on YouTube](https://youtu.be/jRfAEiNwUSE)
+[Module 2: Maps and 3D view](index.md) · Lesson 2.7 · 0:54 · 2026-12-24 · [Watch on YouTube](https://youtu.be/jRfAEiNwUSE)
 
 Draw the flat map in another projection in GeoLibre: polar stereographic for the Arctic and the Antarctic, and grids for the Moon and other worlds.
 
@@ -35,3 +35,8 @@ World cities: <https://data.source.coop/giswqs/opengeos/world_cities.geojson> (G
 Polar basemaps: NASA GIBS, <https://gibs.earthdata.nasa.gov/wms/epsg3413/best/wms.cgi> and <https://gibs.earthdata.nasa.gov/wms/epsg3031/best/wms.cgi> (layer BlueMarble\_ShadedRelief\_Bathymetry).<br>
 Moon basemap: LROC WAC mosaic, <https://planetarymaps.usgs.gov/cgi-bin/mapserv><br>
 Basemap: OpenFreeMap (<https://openfreemap.org>), © OpenMapTiles, data © OpenStreetMap contributors (ODbL, <https://www.openstreetmap.org/copyright>).
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

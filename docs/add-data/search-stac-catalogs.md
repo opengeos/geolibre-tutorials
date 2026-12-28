@@ -32,3 +32,8 @@ Search satellite imagery in GeoLibre with STAC: connect to Earth Search, list Se
 
 Imagery: Sentinel-2 Level-2A (Copernicus, free and open data) from the Earth Search catalog, <https://earth-search.aws.element84.com/v1/><br>
 Basemap: OpenFreeMap (<https://openfreemap.org>), © OpenMapTiles, data © OpenStreetMap contributors (ODbL, <https://www.openstreetmap.org/copyright>).
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

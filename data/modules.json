@@ -26,5 +26,19 @@
     "title": "Layers and symbology",
     "summary": "Organize layers, then style them with icons, categories, heatmaps, charts, popups and 3D.",
     "playlist": "PLCD14oKeNC8g"
+  },
+  {
+    "number": 5,
+    "slug": "labels",
+    "title": "Labels",
+    "summary": "Label map features: expressions, number formats, data-driven size and color, placement, overlap and contour lines.",
+    "playlist": "PLA-wF9pG_Rbs"
+  },
+  {
+    "number": 6,
+    "slug": "rasters",
+    "title": "Rasters",
+    "summary": "Work with rasters: pixel values, color ramps, contrast, classification, band composites, spectral indices and mosaics.",
+    "playlist": "PLYgo_M0Pw8E0"
   }
 ]

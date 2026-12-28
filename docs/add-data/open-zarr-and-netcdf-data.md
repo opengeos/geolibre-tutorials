@@ -33,3 +33,8 @@ Open multidimensional data in GeoLibre: a Zarr store of sea surface temperature 
 Sea surface temperature (Zarr), NOAA OISST v2 monthly: <https://data.source.coop/opengeos/data/zarr/noaa-oisst-v2-monthly.zarr><br>
 Sea surface temperature 2001-2002 (NetCDF, file tos\_O1\_2001-2002.nc): Unidata example files, <https://archive.unidata.ucar.edu/software/netcdf/examples/><br>
 Basemap: OpenFreeMap (<https://openfreemap.org>), © OpenMapTiles, data © OpenStreetMap contributors (ODbL, <https://www.openstreetmap.org/copyright>).
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

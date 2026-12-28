@@ -35,3 +35,8 @@ Change the basemap in GeoLibre: switch between ready-made styles, remove the bas
 Satellite imagery: Sentinel-2 cloudless by EOX IT Services GmbH (contains modified Copernicus Sentinel data), <https://tiles.maps.eox.at> — terms: <https://s2maps.eu><br>
 OpenStreetMap Standard tiles (<https://tile.openstreetmap.org>), © OpenStreetMap contributors (ODbL, <https://www.openstreetmap.org/copyright>).<br>
 Basemap: OpenFreeMap (<https://openfreemap.org>), © OpenMapTiles, data © OpenStreetMap contributors (ODbL, <https://www.openstreetmap.org/copyright>).
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

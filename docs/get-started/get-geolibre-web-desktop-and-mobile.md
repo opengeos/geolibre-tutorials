@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/NuCu74VU3Iw/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/NuCu74VU3Iw" title="Get GeoLibre: web, desktop and mobile" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 1: Get started](index.md) · Lesson 1.1 · 0:57 · 2026-12-24 · [Watch on YouTube](https://youtu.be/NuCu74VU3Iw)
+[Module 1: Get started](index.md) · Lesson 1.1 · 0:58 · 2026-12-24 · [Watch on YouTube](https://youtu.be/NuCu74VU3Iw)
 
 Get GeoLibre, a free and open source GIS platform. Use it in your browser with nothing to install, or install it on Windows, macOS, Linux, Android, iPhone, iPad, Jupyter or R. You will also see what the desktop app adds.
 
@@ -33,3 +33,8 @@ Get GeoLibre, a free and open source GIS platform. Use it in your browser with n
 - Google Play: <https://play.google.com/store/apps/details?id=org.geolibre.app>
 - Python package: <https://pypi.org/project/geolibre/>
 - GitHub releases: <https://github.com/opengeos/GeoLibre/releases>
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

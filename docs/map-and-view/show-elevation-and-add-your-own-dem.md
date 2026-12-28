@@ -35,3 +35,8 @@ Satellite imagery: Sentinel-2 cloudless by EOX IT Services GmbH (contains modifi
 Terrain elevation: Terrain Tiles on AWS, <https://s3.amazonaws.com/elevation-tiles-prod> (credits: <https://registry.opendata.aws/terrain-tiles/>).<br>
 Elevation model: <https://data.source.coop/giswqs/opengeos/dem.tif> (GeoLibre sample data hosted on Source Cooperative).<br>
 Basemap: OpenFreeMap (<https://openfreemap.org>), © OpenMapTiles, data © OpenStreetMap contributors (ODbL, <https://www.openstreetmap.org/copyright>).
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

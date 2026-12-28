@@ -33,3 +33,8 @@ Work with live data in GeoLibre: load a GeoJSON that keeps changing, such as the
 
 Earthquakes of the last day: USGS, <https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson> (public domain). Live data: what you load will differ.<br>
 Basemap: OpenFreeMap (<https://openfreemap.org>), © OpenMapTiles, data © OpenStreetMap contributors (ODbL, <https://www.openstreetmap.org/copyright>).
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

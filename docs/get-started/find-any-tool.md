@@ -34,3 +34,8 @@ Find any tool in GeoLibre with the command palette: run actions, open analysis t
 Countries: <https://data.source.coop/giswqs/opengeos/countries.parquet> (GeoLibre sample data hosted on Source Cooperative).<br>
 Place search: Nominatim, <https://nominatim.org>, © OpenStreetMap contributors (ODbL).<br>
 Basemap: OpenFreeMap (<https://openfreemap.org>), © OpenMapTiles, data © OpenStreetMap contributors (ODbL, <https://www.openstreetmap.org/copyright>).
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

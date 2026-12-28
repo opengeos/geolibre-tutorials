@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/SfOvH_pDNa4/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/SfOvH_pDNa4" title="Add plugins in GeoLibre" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 1: Get started](index.md) · Lesson 1.8 · 0:53 · 2026-12-24 · [Watch on YouTube](https://youtu.be/SfOvH_pDNa4)
+[Module 1: Get started](index.md) · Lesson 1.8 · 0:54 · 2026-12-24 · [Watch on YouTube](https://youtu.be/SfOvH_pDNa4)
 
 Extend GeoLibre with plugins: turn on a built-in one, pick a basemap from its panel, find more data providers and install plugins from the registry.
 
@@ -34,3 +34,8 @@ Extend GeoLibre with plugins: turn on a built-in one, pick a basemap from its pa
 
 OpenStreetMap Standard tiles (<https://tile.openstreetmap.org>), © OpenStreetMap contributors (ODbL, <https://www.openstreetmap.org/copyright>).<br>
 Basemap: OpenFreeMap (<https://openfreemap.org>), © OpenMapTiles, data © OpenStreetMap contributors (ODbL, <https://www.openstreetmap.org/copyright>).
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

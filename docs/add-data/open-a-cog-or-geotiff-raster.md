@@ -34,3 +34,8 @@ Open a raster in GeoLibre, a Cloud Optimized GeoTIFF or a local GeoTIFF: read el
 
 Elevation model: <https://data.source.coop/giswqs/opengeos/dem.tif> (GeoLibre sample data hosted on Source Cooperative).<br>
 Basemap: OpenFreeMap (<https://openfreemap.org>), © OpenMapTiles, data © OpenStreetMap contributors (ODbL, <https://www.openstreetmap.org/copyright>).
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

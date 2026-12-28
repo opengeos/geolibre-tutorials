@@ -32,3 +32,8 @@ Check whether your colors can be read with the color vision preview in GeoLibre:
 
 Land cover: NLCD 2021 from the MRLC web map service, <https://www.mrlc.gov/geoserver/mrlc_display/wms> (public domain).<br>
 Basemap: OpenFreeMap (<https://openfreemap.org>), © OpenMapTiles, data © OpenStreetMap contributors (ODbL, <https://www.openstreetmap.org/copyright>).
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

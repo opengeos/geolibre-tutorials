@@ -34,3 +34,8 @@ Turn a table with coordinates into points in GeoLibre: load a CSV from a URL or 
 US cities (CSV): <https://data.source.coop/giswqs/opengeos/us_cities.csv> (GeoLibre sample data hosted on Source Cooperative).<br>
 Excel workbook with US and world cities: converted with ogr2ogr from the files at <https://data.source.coop/giswqs/opengeos/><br>
 Basemap: OpenFreeMap (<https://openfreemap.org>), © OpenMapTiles, data © OpenStreetMap contributors (ODbL, <https://www.openstreetmap.org/copyright>).
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

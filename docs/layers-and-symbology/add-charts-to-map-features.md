@@ -32,3 +32,8 @@ Draw charts on top of your features in GeoLibre: bar, pie, donut and stacked bar
 
 Countries: <https://data.source.coop/giswqs/opengeos/countries.parquet> (GeoLibre sample data hosted on Source Cooperative).<br>
 Basemap: OpenFreeMap (<https://openfreemap.org>), © OpenMapTiles, data © OpenStreetMap contributors (ODbL, <https://www.openstreetmap.org/copyright>).
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

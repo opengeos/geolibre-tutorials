@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/oEugHc1l5k4/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/oEugHc1l5k4" title="Create, open and save projects in GeoLibre" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 1: Get started](index.md) · Lesson 1.6 · 0:54 · 2026-12-24 · [Watch on YouTube](https://youtu.be/oEugHc1l5k4)
+[Module 1: Get started](index.md) · Lesson 1.6 · 0:55 · 2026-12-24 · [Watch on YouTube](https://youtu.be/oEugHc1l5k4)
 
 Keep your work in GeoLibre projects: name and save them, open them from a file, a URL or the public gallery, use the automatic history and start a new one.
 
@@ -34,3 +34,8 @@ Keep your work in GeoLibre projects: name and save them, open them from a file, 
 Countries: <https://data.source.coop/giswqs/opengeos/countries.parquet> (GeoLibre sample data hosted on Source Cooperative).<br>
 Public project gallery: <https://share.geolibre.app><br>
 Basemap: OpenFreeMap (<https://openfreemap.org>), © OpenMapTiles, data © OpenStreetMap contributors (ODbL, <https://www.openstreetmap.org/copyright>).
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

@@ -34,3 +34,8 @@ Manage your data sources in the GeoLibre Browser panel: add services in one clic
 Aerial imagery: USGS The National Map, <https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer> (public domain).<br>
 Bathymetry: GEBCO web map service, <https://wms.gebco.net/mapserv> (layer GEBCO\_LATEST), <https://www.gebco.net><br>
 Basemap: OpenFreeMap (<https://openfreemap.org>), © OpenMapTiles, data © OpenStreetMap contributors (ODbL, <https://www.openstreetmap.org/copyright>).
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

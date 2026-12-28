@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/BeAnW-fRT1E/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/BeAnW-fRT1E" title="Drag and drop GeoJSON and vector files in GeoLibre" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 3: Add data](index.md) · Lesson 3.1 · 0:49 · 2026-12-24 · [Watch on YouTube](https://youtu.be/BeAnW-fRT1E)
+[Module 3: Add data](index.md) · Lesson 3.1 · 0:50 · 2026-12-24 · [Watch on YouTube](https://youtu.be/BeAnW-fRT1E)
 
 Add vector files to GeoLibre by dragging them onto the map: GeoJSON, GeoPackage and zipped Shapefile, with automatic styling you can change or undo.
 
@@ -34,3 +34,8 @@ Add vector files to GeoLibre by dragging them onto the map: GeoJSON, GeoPackage 
 US cities: <https://data.source.coop/giswqs/opengeos/us_cities.geojson> (GeoLibre sample data hosted on Source Cooperative).<br>
 World cities (GeoPackage) and Las Vegas buildings (zipped Shapefile): converted with ogr2ogr from the files at <https://data.source.coop/giswqs/opengeos/><br>
 Basemap: OpenFreeMap (<https://openfreemap.org>), © OpenMapTiles, data © OpenStreetMap contributors (ODbL, <https://www.openstreetmap.org/copyright>).
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

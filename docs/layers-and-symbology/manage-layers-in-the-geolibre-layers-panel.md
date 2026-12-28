@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/e1wotSzEvp8/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/e1wotSzEvp8" title="Manage layers in the GeoLibre Layers panel" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 4: Layers and symbology](index.md) · Lesson 4.1 · 0:48 · 2026-12-25 · [Watch on YouTube](https://youtu.be/e1wotSzEvp8)
+[Module 4: Layers and symbology](index.md) · Lesson 4.1 · 0:49 · 2026-12-25 · [Watch on YouTube](https://youtu.be/e1wotSzEvp8)
 
 Manage your layers in GeoLibre from the Layers panel: hide and show them, set their opacity, change the drawing order, zoom to one, rename it and turn them all off at once.
 
@@ -34,3 +34,8 @@ Manage your layers in GeoLibre from the Layers panel: hide and show them, set th
 World cities: <https://data.source.coop/giswqs/opengeos/world_cities.geojson> (GeoLibre sample data hosted on Source Cooperative).<br>
 US cities: <https://data.source.coop/giswqs/opengeos/us_cities.geojson> (GeoLibre sample data hosted on Source Cooperative).<br>
 Basemap: OpenFreeMap (<https://openfreemap.org>), © OpenMapTiles, data © OpenStreetMap contributors (ODbL, <https://www.openstreetmap.org/copyright>).
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

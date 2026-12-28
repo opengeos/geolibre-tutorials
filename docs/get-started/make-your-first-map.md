@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/L4xnaNM83KQ/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/L4xnaNM83KQ" title="Make your first map in GeoLibre" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 1: Get started](index.md) · Lesson 1.5 · 0:53 · 2026-12-24 · [Watch on YouTube](https://youtu.be/L4xnaNM83KQ)
+[Module 1: Get started](index.md) · Lesson 1.5 · 0:54 · 2026-12-24 · [Watch on YouTube](https://youtu.be/L4xnaNM83KQ)
 
 Make your first map in GeoLibre: add a countries layer from a URL, color it by population, open its attribute table and click a country to see its attributes.
 
@@ -34,3 +34,8 @@ Make your first map in GeoLibre: add a countries layer from a URL, color it by p
 
 Countries: <https://data.source.coop/giswqs/opengeos/countries.parquet> (GeoLibre sample data hosted on Source Cooperative).<br>
 Basemap: OpenFreeMap (<https://openfreemap.org>), © OpenMapTiles, data © OpenStreetMap contributors (ODbL, <https://www.openstreetmap.org/copyright>).
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

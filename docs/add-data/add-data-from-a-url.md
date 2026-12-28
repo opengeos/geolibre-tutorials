@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/IuDHckSxdqQ/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/IuDHckSxdqQ" title="Add data from a URL in GeoLibre" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 3: Add data](index.md) · Lesson 3.5 · 0:58 · 2026-12-24 · [Watch on YouTube](https://youtu.be/IuDHckSxdqQ)
+[Module 3: Add data](index.md) · Lesson 3.5 · 0:59 · 2026-12-24 · [Watch on YouTube](https://youtu.be/IuDHckSxdqQ)
 
 Add data to GeoLibre just by pasting a URL: it recognizes rasters, XYZ tile templates and vector files and opens the right dialog.
 
@@ -36,3 +36,8 @@ Elevation model: <https://data.source.coop/giswqs/opengeos/dem.tif> (GeoLibre sa
 US cities: <https://data.source.coop/giswqs/opengeos/us_cities.geojson> (GeoLibre sample data hosted on Source Cooperative).<br>
 Aerial imagery: USGS The National Map, <https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer> (public domain).<br>
 Basemap: OpenFreeMap (<https://openfreemap.org>), © OpenMapTiles, data © OpenStreetMap contributors (ODbL, <https://www.openstreetmap.org/copyright>).
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

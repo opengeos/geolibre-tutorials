@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/VxQxKm1YaJE/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/VxQxKm1YaJE" title="Spinning globe and atmosphere effects in GeoLibre" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 2: Maps and 3D view](index.md) · Lesson 2.4 · 0:53 · 2026-12-24 · [Watch on YouTube](https://youtu.be/VxQxKm1YaJE)
+[Module 2: Maps and 3D view](index.md) · Lesson 2.4 · 0:54 · 2026-12-24 · [Watch on YouTube](https://youtu.be/VxQxKm1YaJE)
 
 Show the globe with atmosphere in GeoLibre: halo, stars and constellation lines, and set it spinning on its own for a presentation or a recording.
 
@@ -32,3 +32,8 @@ Show the globe with atmosphere in GeoLibre: halo, stars and constellation lines,
 ## Data and credits
 
 Basemap: OpenFreeMap (<https://openfreemap.org>), © OpenMapTiles, data © OpenStreetMap contributors (ODbL, <https://www.openstreetmap.org/copyright>).
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

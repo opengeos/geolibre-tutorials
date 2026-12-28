@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/NjGnY0q4Yww/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/NjGnY0q4Yww" title="Maps of the Moon, Mars and other worlds in GeoLibre" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 2: Maps and 3D view](index.md) · Lesson 2.3 · 0:53 · 2026-12-24 · [Watch on YouTube](https://youtu.be/NjGnY0q4Yww)
+[Module 2: Maps and 3D view](index.md) · Lesson 2.3 · 0:54 · 2026-12-24 · [Watch on YouTube](https://youtu.be/NjGnY0q4Yww)
 
 Explore maps of other worlds in GeoLibre: switch the globe to Mars, the Moon, Pluto and other moons, choose their mosaics and come back to Earth.
 
@@ -34,3 +34,8 @@ Explore maps of other worlds in GeoLibre: switch the globe to Mars, the Moon, Pl
 Mars and Moon mosaics: <https://tiles.geolibre.app/opm/mars-viking-mdim21> and <https://tiles.geolibre.app/opm/moon-hillshaded-albedo><br>
 Pluto: USGS planetary maps WMS, <https://planetarymaps.usgs.gov/cgi-bin/mapserv> (layer NEWHORIZONS\_PLUTO\_MOSAIC).<br>
 Aerial imagery: USGS The National Map, <https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer> (public domain).
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

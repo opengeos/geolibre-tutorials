@@ -33,3 +33,8 @@ Open GPS and Google Earth data in GeoLibre: load a GPX file as separate waypoint
 Hiking trail (GPX): <https://data.source.coop/giswqs/opengeos/fells_loop.gpx> (GeoLibre sample data hosted on Source Cooperative).<br>
 US cities (KML): converted with ogr2ogr from <https://data.source.coop/giswqs/opengeos/us_cities.geojson><br>
 Basemap: OpenFreeMap (<https://openfreemap.org>), © OpenMapTiles, data © OpenStreetMap contributors (ODbL, <https://www.openstreetmap.org/copyright>).
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

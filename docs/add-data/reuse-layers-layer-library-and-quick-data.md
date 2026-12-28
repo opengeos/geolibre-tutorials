@@ -35,3 +35,8 @@ Reuse your layers in GeoLibre: save them to your personal library and bring them
 US cities: <https://data.source.coop/giswqs/opengeos/us_cities.geojson> (GeoLibre sample data hosted on Source Cooperative).<br>
 Countries: <https://data.source.coop/giswqs/opengeos/countries.parquet> (GeoLibre sample data hosted on Source Cooperative).<br>
 Basemap: OpenFreeMap (<https://openfreemap.org>), © OpenMapTiles, data © OpenStreetMap contributors (ODbL, <https://www.openstreetmap.org/copyright>).
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

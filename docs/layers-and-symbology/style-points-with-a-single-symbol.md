@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/4cXkdRBzwKk/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/4cXkdRBzwKk" title="Style points with a single symbol in GeoLibre" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 4: Layers and symbology](index.md) · Lesson 4.6 · 0:48 · 2026-12-25 · [Watch on YouTube](https://youtu.be/4cXkdRBzwKk)
+[Module 4: Layers and symbology](index.md) · Lesson 4.6 · 0:49 · 2026-12-25 · [Watch on YouTube](https://youtu.be/4cXkdRBzwKk)
 
 Give every point the same style in GeoLibre: fill and outline colors, stroke width, circle radius, fill and stroke opacity, and hollow points.
 
@@ -32,3 +32,8 @@ Give every point the same style in GeoLibre: fill and outline colors, stroke wid
 
 US cities: <https://data.source.coop/giswqs/opengeos/us_cities.geojson> (GeoLibre sample data hosted on Source Cooperative).<br>
 Basemap: OpenFreeMap (<https://openfreemap.org>), © OpenMapTiles, data © OpenStreetMap contributors (ODbL, <https://www.openstreetmap.org/copyright>).
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

@@ -34,3 +34,8 @@ Add a PMTiles archive to GeoLibre, draw its vector tiles and color its hexagons 
 
 Building counts per H3 cell (PMTiles): <https://data.source.coop/giswqs/opengeos/building_count_h3.pmtiles> (GeoLibre sample data hosted on Source Cooperative).<br>
 Basemap: OpenFreeMap (<https://openfreemap.org>), © OpenMapTiles, data © OpenStreetMap contributors (ODbL, <https://www.openstreetmap.org/copyright>).
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

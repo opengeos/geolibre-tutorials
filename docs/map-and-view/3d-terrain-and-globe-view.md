@@ -34,3 +34,8 @@ See the Earth as a globe or a flat map in GeoLibre, turn on 3D terrain over the 
 Satellite imagery: Sentinel-2 cloudless by EOX IT Services GmbH (contains modified Copernicus Sentinel data), <https://tiles.maps.eox.at> — terms: <https://s2maps.eu><br>
 Terrain elevation: Terrain Tiles on AWS, <https://s3.amazonaws.com/elevation-tiles-prod> (credits: <https://registry.opendata.aws/terrain-tiles/>).<br>
 Basemap: OpenFreeMap (<https://openfreemap.org>), © OpenMapTiles, data © OpenStreetMap contributors (ODbL, <https://www.openstreetmap.org/copyright>).
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }
